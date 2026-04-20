@@ -1,0 +1,56 @@
+.air-quality {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.air-quality h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.aqi-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.aqi-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.aqi-label {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.pollutants {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.pollutant {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pollutant-name {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.pollutant-value {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
